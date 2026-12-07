@@ -5,7 +5,47 @@
     <link>https://tr.beequation.com/blog/</link>
     <description>Beequation’dan haberler, matematik fikirleri ve yeni rehberler.</description>
     <language>tr</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tr.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>İki basamaklı sayılar zihinden nasıl çarpılır?</title>
+      <link>https://tr.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>İki basamaklı sayıları zihinden çarpma için dört yöntem: basamaklarına ayırma, yuvarlama, yarılama ve karelerden yararlanma. Çözümlü örnekler ve cevaplı alıştırmalar.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://tr.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Erken bitirenler için matematik bulmacaları: cevaplı 7 kart</title>
+      <link>https://tr.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Anasınıfından 6. sınıfa kadar etkinliği erken bitiren öğrenciler için yedi matematik bulmacası: hazır yönergeler, ipuçları, ek görevler ve açıklamalı cevaplar.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://tr.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Ücretsiz erişilebilir matematik çalışma kâğıtları</title>
+      <link>https://tr.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>İlkokul için büyük yazılı, kolay okunan ve Braille matematik çalışma kâğıtları; dokunsal PDF ve EPUB seçenekleri, baskı önerileri ve cevaplı alıştırmalar.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://tr.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Zihinden işlem nasıl hızlanır? Yetişkinler için yöntemler</title>
+      <link>https://tr.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Kafadan hesap yaparken uygun yöntemi seçin. Basamaklarına ayırma, yuvarlama ve düzeltme, beş dakikalık günlük çalışma ve cevaplı on alıştırma.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://tr.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
